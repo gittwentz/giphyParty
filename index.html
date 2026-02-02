@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!--
+  This tells the browser that this document is HTML5.
+  Without this, the browser might render the page incorrectly.
+-->
+<html lang="en">
+<head>
+  <!--
+    Specifies the character encoding.
+    UTF-8 supports almost all characters and symbols.
+  -->
+  <meta charset="UTF-8">
+
+  <!--
+    Makes the site responsive on mobile devices.
+    This tells the browser how to scale the page.
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!--
+    This title appears in the browser tab.
+  -->
+  <title>Giphy Party</title>
+
+  <!--
+    Link to our external CSS file.
+    This file controls how the page looks (colors, layout, spacing).
+  -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!--
+    The <main> tag holds the primary content of the page.
+  -->
+  <main class="container">
+
+    <!-- Main page heading -->
+    <h1>🎉 Giphy Party 🎉</h1>
+
+    <!--
+      This section contains the form and the clear button.
+      It controls user interaction.
+    -->
+    <section class="controls">
+
+      <!--
+        The form allows the user to submit a search request.
+        JavaScript listens for the "submit" event on this form.
+      -->
+      <form id="searchForm">
+
+        <!--
+          Text input where the user types what they want to search.
+          The "required" attribute prevents empty submissions.
+        -->
+        <input
+          id="searchTerm"
+          type="text"
+          placeholder="Search for a GIF (cats, funny, memes...)"
+          required
+        >
+
+        <!--
+          Submit button for the form.
+          Clicking this triggers the form's submit event.
+        -->
+        <button type="submit">Search</button>
+      </form>
+
+      <!--
+        This button removes all GIFs from the page.
+        JavaScript listens for a "click" event on this button.
+      -->
+      <button id="removeAllBtn" class="danger">
+        Remove All GIFs
+      </button>
+    </section>
+
+    <!--
+      This area shows messages to the user,
+      like loading states or errors.
+    -->
+    <div id="status" class="status"></div>
+
+    <!--
+      This section will hold all the GIF images.
+      JavaScript dynamically adds content here.
+    -->
+    <section id="results" class="results"></section>
+  </main>
+
+  <!--
+    Axios library:
+    This lets us make HTTP requests easily.
+  -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+  <!--
+    Our JavaScript file.
+    This MUST be loaded after axios.
+  -->
+  <script src="index.js"></script>
+</body>
+</html>

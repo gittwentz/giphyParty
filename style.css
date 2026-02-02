@@ -1,0 +1,138 @@
+/* 
+  Apply box-sizing to all elements.
+  This makes sizing and layouts more predictable.
+*/
+* {
+  box-sizing: border-box;
+}
+
+/*
+  Basic page styling
+*/
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #0b1020;
+  color: #ffffff;
+}
+
+/*
+  Main container that centers content
+*/
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/*
+  Page title styling
+*/
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/*
+  Controls section (form + buttons)
+*/
+.controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+/*
+  Form layout
+*/
+form {
+  display: flex;
+  gap: 8px;
+}
+
+/*
+  Text input styling
+*/
+input {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+}
+
+/*
+  Buttons styling
+*/
+button {
+  padding: 10px 14px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background-color: #6366f1;
+  color: white;
+}
+
+/*
+  Hover effect for buttons
+*/
+button:hover {
+  opacity: 0.9;
+}
+
+/*
+  Danger button (remove all)
+*/
+button.danger {
+  background-color: #ef4444;
+}
+
+/*
+  Status text (messages)
+*/
+.status {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+/*
+  Results grid where GIFs appear
+*/
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+/*
+  Individual GIF card
+*/
+.gifCard {
+  position: relative;
+  background-color: #111827;
+  padding: 6px;
+  border-radius: 10px;
+}
+
+/*
+  GIF image styling
+*/
+.gifCard img {
+  width: 100%;
+  display: block;
+  border-radius: 6px;
+}
+
+/*
+  Button to remove a single GIF
+*/
+.removeOne {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background-color: rgba(0,0,0,0.6);
+  font-size: 12px;
+}
